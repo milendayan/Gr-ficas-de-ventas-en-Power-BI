@@ -40,7 +40,7 @@ El objetivo principal es **comparar los ingresos de McDonald's y Burger King**, 
 
 ### 🟡 McDonald’s
 - Se observa un **crecimiento constante en los ingresos operativos (Operating Income)** desde el año **2021 hasta 2023**.  
-- En **2021** los ingresos rondaban los **9,200 millones**, alcanzando en **2023** cerca de **11,800 millones**.  
+- En **2021** los ingresos rondaban los **10,356**, alcanzando en **2023** cerca de **11,647**.  
 - Este aumento refleja una **tendencia positiva sostenida**, lo que indica una buena gestión en costos, ventas y expansión global.  
 - El comportamiento sugiere que McDonald’s mantiene una **estrategia estable de crecimiento**, consolidando su liderazgo en el mercado.  
 
@@ -48,7 +48,7 @@ El objetivo principal es **comparar los ingresos de McDonald's y Burger King**, 
 
 ### 🔴 Burger King
 - Los datos de **ventas totales a nivel de sistema (System Wide Sales Total)** también muestran un **crecimiento progresivo** en el mismo periodo.  
-- En **2021** los ingresos estaban cerca de **21,000 millones**, mientras que en **2023** alcanzaron aproximadamente **27,000 millones**.  
+- En **2021** los ingresos estaban cerca de **21,690**, mientras que en **2023** alcanzaron aproximadamente **27,019**.  
 - El crecimiento es **más pronunciado en términos absolutos** que en McDonald’s, mostrando que Burger King está ampliando su alcance en ventas.  
 - Esto puede estar asociado a **estrategias de expansión internacional y diversificación de productos**.  
 
