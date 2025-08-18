@@ -33,37 +33,32 @@ Antes de realizar el análisis, se llevaron a cabo algunos pasos de transformaci
 ## 🔹 Objetivo del Análisis
 El objetivo principal es **comparar los ingresos de McDonald's y Burger King**, identificando patrones de ventas y tendencias a lo largo del tiempo para observar cómo se comportan estos dos comercios.
 
-
 ---
 
 ## 🔹 Resultados del Análisis
 
 ### 🟡 McDonald’s
-- Se observa un **crecimiento constante en los ingresos operativos (Operating Income)** desde el año **2021 hasta 2023**.  
-- En **2021** los ingresos rondaban los **10,356**, alcanzando en **2023** cerca de **11,647**.  
-- Este aumento refleja una **tendencia positiva sostenida**, lo que indica una buena gestión en costos, ventas y expansión global.  
-- El comportamiento sugiere que McDonald’s mantiene una **estrategia estable de crecimiento**, consolidando su liderazgo en el mercado.  
+- Los ingresos operativos crecieron de **10.356 en 2021** a **11.647 en 2023**.  
+- El aumento fue constante y refleja una **gestión estable y eficiente**.  
 
 ---
 
 ### 🔴 Burger King
-- Los datos de **ventas totales a nivel de sistema (System Wide Sales Total)** también muestran un **crecimiento progresivo** en el mismo periodo.  
-- En **2021** los ingresos estaban cerca de **21,690**, mientras que en **2023** alcanzaron aproximadamente **27,019**.  
-- El crecimiento es **más pronunciado en términos absolutos** que en McDonald’s, mostrando que Burger King está ampliando su alcance en ventas.  
-- Esto puede estar asociado a **estrategias de expansión internacional y diversificación de productos**.  
+- Las ventas totales subieron de **21.690 en 2021** a **27.019 en 2023**.  
+- El crecimiento fue más fuerte que en McDonald’s, mostrando una **expansión acelerada**.  
 
 ---
 
 ### ⚖️ Comparación General
-- **Ambas cadenas presentan crecimiento constante**, lo que refleja estabilidad en el sector de comida rápida.  
-- **McDonald’s** destaca por la solidez de su **ingreso operativo**, indicador de rentabilidad y eficiencia.  
-- **Burger King**, aunque parte de un volumen mayor de **ventas totales**, debe vigilar la relación entre ventas y utilidades para asegurar que el crecimiento en facturación se traduzca en beneficios netos.  
+- **Ambas cadenas crecieron de forma sostenida** entre 2021 y 2023.  
+- **McDonald’s** destaca en **eficiencia y utilidades**.  
+- **Burger King** sobresale por su **mayor volumen de ventas**.  
 
 ---
 
 ## ✅ Conclusión
-- **McDonald’s** muestra un **crecimiento más sólido en eficiencia y utilidades**.  
-- **Burger King** presenta un **mayor dinamismo en ventas brutas**.  
-- En conjunto, ambas marcas reflejan la **fortaleza y competitividad del sector de comida rápida** a nivel global.  
+- **McDonald’s** creció de forma **estable y rentable**.  
+- **Burger King** tuvo un crecimiento **más acelerado en ventas brutas**.  
+- En conjunto, ambas cadenas confirman la **fortaleza del sector de comida rápida** y su papel como líderes globales.  
 
 ---
